@@ -1,10 +1,12 @@
 body {
+  font-family: "Josefin Sans", sans-serif;
   display: flex;
   justify-content: center;
   align-items: center;
   min-height: 100vh;
-  background: #fc1e8a;
+  background: wheat;
   user-select: none;
+  background-color: wheat;
 }
 
 .container {
@@ -13,40 +15,45 @@ body {
   flex-direction: column;
   justify-content: center;
   align-items: center;
-  gap: 30px;
+  gap: 20px;
   background: linear-gradient(
     325deg,
-    #03001e 0%,
-    #7303c0 30%,
-    #ec38bc 70%,
+    #2B332D 0%,
+    #35503D 30%,
+    #23CF54 70%,
     #fdeff9 100%
   );
-  padding: 40px 60px;
+  padding: 20px 60px;
+  border-radius: 24px;
 }
 
 h2 {
-  font-size: 3em;
-  color: #fff;
+  font-family: "Josefin Sans", sans-serif;
+  font-weight: 900;
+  font-size: 24px;
+  color: black;
   text-transform: uppercase;
   letter-spacing: 0.1em;
 }
 
 .reset {
+  font-family: "Josefin Sans", sans-serif;
   padding: 15px 20px;
   width: 100%;
   color: #000;
   background-color: #fff;
   border: none;
-  font-size: 1.5em;
+  font-size: 14px;
   letter-spacing: 0.1em;
   text-transform: uppercase;
   cursor: pointer;
   font-weight: 600;
+  border-radius: 14px;
 }
 
 .reset:focus {
-  color: #ec38bc;
-  background-color: #262809;
+  color: white;
+  background-color: black;
 }
 
 .game {
@@ -77,7 +84,7 @@ h2 {
   content: "";
   position: absolute;
   inset: 0;
-  background: #404040;
+  background: #A6A884;
   /* opacity: 0.85; */
   transition: 0.25s;
   transform: rotateY(0deg);
