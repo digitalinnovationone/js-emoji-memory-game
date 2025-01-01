@@ -5,15 +5,17 @@ body {
   min-height: 100vh;
   background: #fc1e8a;
   user-select: none;
+  overflow-x: hidden;
+overflow-y: hidden;
 }
 
 .container {
-  position: relative;
+  position: absolute;
   display: flex;
   flex-direction: column;
   justify-content: center;
   align-items: center;
-  gap: 30px;
+  gap: 20px;
   background: linear-gradient(
     325deg,
     #03001e 0%,
@@ -29,24 +31,6 @@ h2 {
   color: #fff;
   text-transform: uppercase;
   letter-spacing: 0.1em;
-}
-
-.reset {
-  padding: 15px 20px;
-  width: 100%;
-  color: #000;
-  background-color: #fff;
-  border: none;
-  font-size: 1.5em;
-  letter-spacing: 0.1em;
-  text-transform: uppercase;
-  cursor: pointer;
-  font-weight: 600;
-}
-
-.reset:focus {
-  color: #ec38bc;
-  background-color: #262809;
 }
 
 .game {
@@ -67,8 +51,23 @@ h2 {
   align-items: center;
   justify-content: center;
   background-color: #fff;
-
+  border-radius: 10px;
   font-size: 3em;
+  transform: rotateY(180deg);
+  transition: 0.25s;
+}
+
+img{
+  position: relative;
+  width: 100px;
+  height: 100px;
+  object-fit: fill;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  background-color: #fff;
+  border-radius: 10px;
+  /*font-size: 3em;*/
   transform: rotateY(180deg);
   transition: 0.25s;
 }
@@ -82,6 +81,19 @@ h2 {
   transition: 0.25s;
   transform: rotateY(0deg);
   backface-visibility: hidden;
+  border-radius: 10px;
+}
+
+.img::after {
+  content: "";
+  position: absolute;
+  inset: 0;
+  background: #404040;
+  /* opacity: 0.85; */
+  transition: 0.25s;
+  transform: rotateY(0deg);
+  backface-visibility: hidden;
+  border-radius: 10px;
 }
 
 .item.boxOpen {
@@ -91,4 +103,46 @@ h2 {
 .boxOpen::after,
 .boxMatch::after {
   transform: rotateY(180deg);
+}
+
+dialog{
+  /*display: flex;*/
+  left: 50%;
+  top: 50%;
+  transform: translate(-50%, -50%);
+  min-width: 40%;
+  /*z-index: 1;*/
+  justify-content: center;
+  align-items: center;
+  width: 400px;
+  height: 100px;
+  border-radius: .5rem;
+}
+
+.modal{
+  padding: 10px;
+  text-align: center;
+}
+
+.button{
+  padding: 5px 10px;
+  /*margin-left: 40px;*/
+  font-size: 12px;
+  font-weight: 600;
+  cursor: pointer;
+  color: #000;
+  background-color: #fff;
+}
+
+button:hover{
+  color: #fff;
+  background-color: #ec38bc;
+}
+
+p{
+  font-size: 20px;
+  color: black;
+  text-transform: uppercase;
+  letter-spacing: 0.1em;
+  font-weight: 600;
 }
